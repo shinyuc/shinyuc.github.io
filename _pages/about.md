@@ -27,9 +27,9 @@ Prior to joining WashU, I received my M.S. degree in Electrical and Computer Eng
   line-height: 1.6;
 ">
   <i class="fa fa-briefcase" style="margin-right: 10px;"></i>
-  <strong>Open to Opportunities in 2027!</strong>
-  I am seeking postdoctoral and industry opportunities
-  starting in 2027. Feel free to reach out!
+  <strong>Open to Industry Opportunities</strong> —
+  I’m seeking a Summer 2027 internship and full-time roles
+  starting in January 2028. Feel free to reach out!
 </div>
 
 
